@@ -13,13 +13,55 @@ By completing this lab, you will learn to:
 - Execute commands inside running containers
 - Manage container resources (CPU, memory)
 
+## Demos
+
+
+### Docker version & login
+![](demos/0.jpg)
+
+### Docker image pulling (nginx)
+![](demos/1.jpg)
+![](demos/2.jpg)
+
+### Docker image running (nginx)
+![](demos/4.jpg)
+
+### Docker --all containers
+![](demos/5.jpg)
+
+### Docker container removal
+![](demos/6.jpg)
+
+### Docker new ubuntu image installed
+![](demos/7.jpg)
+
+### Ubuntu container cmd execution (curl's version)
+![](demos/8.jpg)
+
+### Ubuntu container cmd execution without container access
+![](demos/9.jpg)
+
+### Running container with mem & cpu restriction
+![](demos/10.jpg)
+
+### Container's stats
+![](demos/stats.gif)
+
+### Creating an image from a container
+![](demos/11.jpg)
+
+### Pushing image to DockerHub
+![](demos/12.jpg)
+
+### DockerHub repos (image pushed successfully)
+![](demos/13.jpg)
+
+---
+
 ## 📁 Repository Structure
 ```
 ├── README.md                 # This file
-├── Lab2-Guide.pdf           # Original lab manual (French)
-├── commands-cheatsheet.md   # Docker commands reference
-├── step-by-step-guide.md    # Detailed walkthrough
-└── solutions/               # Sample solutions and outputs
+└── demos/                   # Demo media
 ```
 
 ## 🚀 Getting Started
